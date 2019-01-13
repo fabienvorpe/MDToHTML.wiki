@@ -1,5 +1,7 @@
 Guillaume Chacun, Fabien Vorpe & Noah Graells INF3dlm-a
+
 Cours de Compilateur, 2018-2019
+
 Rendu le 13.01.2019
 
 # Introduction
