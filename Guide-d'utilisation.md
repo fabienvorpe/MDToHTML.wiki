@@ -1,5 +1,3 @@
-# MDToHTML, Guide d'utilisation
-
 Ce document est le guide d'utilisation du projet MDToHTML, réalisé par Chacun Guillaume, Graells Noah & Vorpe Fabien.
 
 ## Requirements
